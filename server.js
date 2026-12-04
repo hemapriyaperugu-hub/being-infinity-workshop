@@ -30,7 +30,7 @@ function findIndex(id){
     return -1;
 }
 
-app.get("/api/randomUser",function(req,res){
+app.get("/api/users/randomUser",function(req,res){
     if(users.length===0){
         return res.status(404).json({
             "message":"No users found"

@@ -41,6 +41,6 @@ body{
     color:black;
     text-decoration: none;
 }
-.navbar a:hover;{
+.navbar a:hover{
     cursor:pointer;
 }
